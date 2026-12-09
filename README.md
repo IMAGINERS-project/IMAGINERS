@@ -3,8 +3,8 @@ An overview of the IMAGINERS project, IMAGINg-based augmentation for RobotIc-ass
 
 ## Manuscripts
 
-| Journal | Authors | Link to the paper | Citation in BibTeX |
-|---|---|---|---|
-| npj Digital Surgery | Korsten et al. | [Paper](https://doi.org/10.1038/s44484-026-00013-7) | [BibTeX](bibtex/korsten2026validation.bib) |
-| npj Digital Surgery | Lenting et al. | [Paper](https://doi.org/10.1038/s44484-026-00019-1) | [BibTeX](bibtex/lenting2026arise.bib) |
-| Innovations: Technology and Techniques in Cardiothoracic and Vascular Surgery | Mank et al. | [Paper](https://doi.org/10.1177/15569845261487190) | [BibTeX](bibtex/mank2026orientation.bib) |
+| Journal | Description | Authors | Link to the paper | Citation in BibTeX |
+|---|---|---|---|---|
+| npj Digital Surgery | Validation of AI for intraoperative surgical guidance | Korsten et al. | [Paper](https://doi.org/10.1038/s44484-026-00013-7) | [BibTeX](bibtex/korsten2026validation.bib) |
+| npj Digital Surgery | A global framework for evaluating augmented reality in surgery | Lenting et al. | [Paper](https://doi.org/10.1038/s44484-026-00019-1) | [BibTeX](bibtex/lenting2026arise.bib) |
+| Innovations: Technology and Techniques in Cardiothoracic and Vascular Surgery | Automated pulmonary orientation detection for intraoperative guidance | Mank et al. | [Paper](https://doi.org/10.1177/15569845261487190) | [BibTeX](bibtex/mank2026orientation.bib) |
