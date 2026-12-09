@@ -1,6 +1,8 @@
 # IMAGINERS Project
 An overview of the IMAGINERS project, IMAGINg-based augmentation for RobotIc-assisted lung Surgery: the IMAGINERS project for automated and intelligent surgical guidance. This page will provide updates regarding publications, both manuscripts and conference proceedings. Any IMAGINERS related news or updates are also shared through this page.
 
+![IMAGINERS Project](IMAGINERS_GITHUB.png)
+
 ## Manuscripts
 
 | Journal | Description | Authors | Link to the paper | Citation in BibTeX |
