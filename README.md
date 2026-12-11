@@ -20,7 +20,7 @@ An overview of the IMAGINERS project, IMAGINg-based augmentation for RobotIc-ass
 
 ### Other
 
-| Venue | Description | Authors | Link to the paper | Citation in BibTeX |
+| Location | Description | Authors | Link to the paper | Citation in BibTeX |
 |---|---|---|---|---|
 
 ## Funding
